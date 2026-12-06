@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-05T22:52:13.126622+00:00",
+  "last_global_update": "2026-12-06T03:52:28.419673+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 3
     },
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 77
     },
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 69
     },
@@ -57,10 +57,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
-      "articles_count": 36
+      "articles_count": 35
     },
     {
       "source_id": "motorsport_en",
@@ -72,8 +72,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 64
     },
@@ -87,10 +87,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
-      "articles_count": 76
+      "articles_count": 77
     },
     {
       "source_id": "autoracer",
@@ -102,8 +102,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 28
     },
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 48
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 18
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 2
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 24
     },
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 16
     },
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 39
     },
@@ -237,13 +237,30 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-05T22:52:13.126622+00:00",
-      "last_success": "2026-12-05T22:52:13.126622+00:00",
+      "last_checked": "2026-12-06T03:52:28.419673+00:00",
+      "last_success": "2026-12-06T03:52:28.419673+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "6d2ffeefac886b878778",
+      "original_title": "‘Incredibly tough’ – Oscar Piastri makes key McLaren admission at Abu Dhabi Grand Prix",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-grand-prix-2026-qualifying-reaction",
+      "normalized_url": "https://planetf1.com/news/oscar-piastri-abu-dhabi-grand-prix-2026-qualifying-reaction",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2026-12-06T00:02:02+00:00",
+      "collection_date": "2026-12-06T03:52:27.163352+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/05172519/oscar-piastri-balaclava-mclaren-garage-planetf1-120x120.jpg",
+      "description": "McLaren sits behind Red Bull on countback in the Constructors' standings, with Oscar Piastri set to start fifth in Abu Dhabi.",
+      "original_language": "en",
+      "category": "Race Weekend",
+      "persian_summary": null,
+      "cluster_id": "28390a35d8ad7ecb"
+    },
     {
       "id": "4c172b0cf49ee8f77455",
       "original_title": "Hadjar 'was on fire' to grab pole in Abu Dhabi – Verstappen",
@@ -8726,23 +8743,6 @@
       "category": "Technical News",
       "persian_summary": null,
       "cluster_id": "8bbde5e46801b838"
-    },
-    {
-      "id": "08059cf6fac2695038e4",
-      "original_title": "F1 | Vasseur guarda al futuro: \"Faremo tesoro degli insegnamenti dalle ultime gare per il 2027\"",
-      "translated_title": "",
-      "original_url": "https://it.motorsport.com/f1/news/f1-vasseur-guarda-al-futuro-faremo-tesoro-degli-insegnamenti-delle-ultime-gare-per-il-2027/10879945/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-      "normalized_url": "https://it.motorsport.com/f1/news/f1-vasseur-guarda-al-futuro-faremo-tesoro-degli-insegnamenti-delle-ultime-gare-per-il-2027/10879945",
-      "source_id": "motorsport_it",
-      "source_name": "Motorsport.com IT",
-      "publication_date": "2026-12-02T16:36:03+00:00",
-      "collection_date": "2026-12-03T13:17:51.340812+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/2QedxBJ2/s6/lewis-hamilton-ferrari.jpg",
-      "description": "La Ferrari non vede l’ora di chiudere la stagione 2026: il secondo posto nel mondiale Costruttori è stato il massimo risultato a cui la Scuderia poteva ambire vista la netta superiorità della Mercedes, per cui l’attenzione dei tecnici diretti da Loic Serra è già concentrata al prossimo campionato. L’ultimo appuntamento in calendario propone il tracciato di Abu Dhabi che ... Continua a leggere",
-      "original_language": "it",
-      "category": "Transfers & Rumors",
-      "persian_summary": null,
-      "cluster_id": "eff9e9d5927d5b57"
     }
   ]
 }
