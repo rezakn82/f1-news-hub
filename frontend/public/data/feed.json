@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-06T21:24:44.456826+00:00",
+  "last_global_update": "2026-12-07T02:45:24.915793+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
       "articles_count": 2
     },
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
       "articles_count": 70
     },
@@ -42,10 +42,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
-      "articles_count": 66
+      "articles_count": 67
     },
     {
       "source_id": "motorsport_it",
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
       "articles_count": 38
     },
@@ -72,10 +72,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
-      "articles_count": 58
+      "articles_count": 59
     },
     {
       "source_id": "planetf1",
@@ -87,10 +87,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
-      "articles_count": 76
+      "articles_count": 77
     },
     {
       "source_id": "autoracer",
@@ -102,10 +102,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
-      "articles_count": 28
+      "articles_count": 27
     },
     {
       "source_id": "f1technical",
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
       "articles_count": 47
     },
@@ -147,10 +147,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
-      "articles_count": 20
+      "articles_count": 19
     },
     {
       "source_id": "fia_official",
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
       "articles_count": 1
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,10 +192,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
-      "articles_count": 27
+      "articles_count": 26
     },
     {
       "source_id": "racefans",
@@ -207,10 +207,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
-      "articles_count": 16
+      "articles_count": 15
     },
     {
       "source_id": "pitpass",
@@ -222,10 +222,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
-      "articles_count": 51
+      "articles_count": 52
     },
     {
       "source_id": "f1_insider",
@@ -237,13 +237,64 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-06T21:24:44.456826+00:00",
-      "last_success": "2026-12-06T21:24:44.456826+00:00",
+      "last_checked": "2026-12-07T02:45:24.915793+00:00",
+      "last_success": "2026-12-07T02:45:24.915793+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "c047ea3ae4c18ba8a958",
+      "original_title": "Oscar Piastri telemetry data settles Abu Dhabi GP McLaren strategy debate",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/f1-data/oscar-piastri-mclaren-data-f1-2026-abu-dhabi-grand-prix",
+      "normalized_url": "https://planetf1.com/f1-data/oscar-piastri-mclaren-data-f1-2026-abu-dhabi-grand-prix",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2026-12-06T23:59:30+00:00",
+      "collection_date": "2026-12-07T02:45:21.637597+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/06192719/oscar-piastri-mclaren-abu-dhabi-2026-planetf1-120x120.jpg",
+      "description": "Oscar Piastri was just two laps away from winning the Abu Dhabi Grand Prix before losing the lead to Max Verstappen.",
+      "original_language": "en",
+      "category": "Race Weekend",
+      "persian_summary": null,
+      "cluster_id": "28390a35d8ad7ecb"
+    },
+    {
+      "id": "2fd1a9d528419e4deef6",
+      "original_title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2026-12-06T23:53:18+00:00",
+      "collection_date": "2026-12-07T02:45:21.320198+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881061-b706-2.jpg",
+      "description": "Formula 1’s 11th team has barely completed its pointless debut campaign, yet the paddock is already debating how to fortify the championship’s entry rules. Speaking on Sunday morning at the 2026 Abu Dhabi Grand Prix, McLaren Racing CEO Zak Brown joined Mercedes counterpart Toto Wolff in criticising persistent reports that TWG Global - estimated to hold a 67% stake in Cadillac F1 alongside ... Keep reading",
+      "original_language": "en",
+      "category": "Race Weekend",
+      "persian_summary": null,
+      "cluster_id": "47e70495393db474"
+    },
+    {
+      "id": "e1e383c7a49d73bb8bf7",
+      "original_title": "Abu Dhabi Grand Prix: Fastest Race Laps",
+      "translated_title": "",
+      "original_url": "https://www.pitpass.com/84386/Abu-Dhabi-Grand-Prix-Fastest-Race-Laps",
+      "normalized_url": "https://pitpass.com/84386/Abu-Dhabi-Grand-Prix-Fastest-Race-Laps",
+      "source_id": "pitpass",
+      "source_name": "Pitpass",
+      "publication_date": "2026-12-06T22:18:00+00:00",
+      "collection_date": "2026-12-07T02:45:23.136521+00:00",
+      "thumbnail_url": null,
+      "description": "Fastest times posted by each driver during the Etihad Airways Abu Dhabi Grand Prix.",
+      "original_language": "en",
+      "category": "Race Weekend",
+      "persian_summary": null,
+      "cluster_id": "4f571b8fb6b34420"
+    },
     {
       "id": "2164636a583e893f4acb",
       "original_title": "Abu Dhabi GP result 'a bittersweet end' to 2026 – Antonelli",
@@ -1416,6 +1467,23 @@
       "category": "FIA & Regulations",
       "persian_summary": null,
       "cluster_id": "28390a35d8ad7ecb"
+    },
+    {
+      "id": "9655b528a8fbcd0cc46e",
+      "original_title": "Abu Dhabi Grand Prix: Driver Tyre Strategies",
+      "translated_title": "",
+      "original_url": "https://www.pitpass.com/84385/Abu-Dhabi-Grand-Prix-Driver-Tyre-Strategies",
+      "normalized_url": "https://pitpass.com/84385/Abu-Dhabi-Grand-Prix-Driver-Tyre-Strategies",
+      "source_id": "pitpass",
+      "source_name": "Pitpass",
+      "publication_date": "2026-12-06T16:20:00+00:00",
+      "collection_date": "2026-12-07T02:45:23.136521+00:00",
+      "thumbnail_url": null,
+      "description": "Drivers' tyre strategy during the Etihad Airways Abu Dhabi Grand Prix.",
+      "original_language": "en",
+      "category": "Race Weekend",
+      "persian_summary": null,
+      "cluster_id": "4f571b8fb6b34420"
     },
     {
       "id": "faffbabd1e5dc1315d65",
@@ -3201,6 +3269,23 @@
       "category": "Race Weekend",
       "persian_summary": null,
       "cluster_id": "28390a35d8ad7ecb"
+    },
+    {
+      "id": "b15ed1b31a50a8d95ac2",
+      "original_title": "Formula 2, le classifiche finali piloti e costruttori del 2026",
+      "translated_title": "",
+      "original_url": "https://sport.sky.it/formula-1/formula-2-classifiche-2026",
+      "normalized_url": "https://sport.sky.it/formula-1/formula-2-classifiche-2026",
+      "source_id": "skysport_f1_it",
+      "source_name": "Sky Sport F1 IT",
+      "publication_date": "2026-12-06T00:00:00+00:00",
+      "collection_date": "2026-12-07T02:45:21.894464+00:00",
+      "thumbnail_url": null,
+      "description": "",
+      "original_language": "it",
+      "category": "Latest News",
+      "persian_summary": null,
+      "cluster_id": "b6cf84748d19bb9a"
     },
     {
       "id": "e84c03884c1c03ea26ea",
@@ -8658,91 +8743,6 @@
       "category": "Race Weekend",
       "persian_summary": null,
       "cluster_id": "28390a35d8ad7ecb"
-    },
-    {
-      "id": "b9890d6e22fa3fe50dd7",
-      "original_title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
-      "translated_title": "",
-      "original_url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "normalized_url": "https://autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338",
-      "source_id": "autosport",
-      "source_name": "Autosport",
-      "publication_date": "2026-12-04T10:38:24+00:00",
-      "collection_date": "2026-12-04T17:12:31.428210+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/YE9E8e5Y/s6/max-verstappen-red-bull-racing.jpg",
-      "description": "Max Verstappen once again voiced his dissatisfaction over the team radio, but was still two and a half tenths faster than Charles Leclerc in Formula 1’s Abu Dhabi Grand Prix opening practice. A week after tackling the succession of high-speed corners at the Lusail International Circuit, the drivers faced a different challenge in Abu Dhabi on a more balanced circuit. The opening practice ... Keep reading",
-      "original_language": "en",
-      "category": "Race Weekend",
-      "persian_summary": null,
-      "cluster_id": "28390a35d8ad7ecb"
-    },
-    {
-      "id": "373e77abb9529de3d7e4",
-      "original_title": "Verstappen leads first practice without using soft tyres | Formula 1",
-      "translated_title": "",
-      "original_url": "https://www.racefans.net/2026/12/04/verstappen-leads-first-practice-without-using-soft-tyres/",
-      "normalized_url": "https://racefans.net/2026/12/04/verstappen-leads-first-practice-without-using-soft-tyres",
-      "source_id": "racefans",
-      "source_name": "RaceFans",
-      "publication_date": "2026-12-04T10:38:03+00:00",
-      "collection_date": "2026-12-04T17:12:32.846096+00:00",
-      "thumbnail_url": null,
-      "description": "Max Verstappen set the pace in the first practice session for the Abu Dhabi Grand Prix using the medium compound tyres.",
-      "original_language": "en",
-      "category": "Race Weekend",
-      "persian_summary": null,
-      "cluster_id": "c333f02cf812770d"
-    },
-    {
-      "id": "c6057d8a3367a2126ee9",
-      "original_title": "FP1 Abu Dhabi: Verstappen davanti, prove di 2027 per Mercedes e Ferrari",
-      "translated_title": "",
-      "original_url": "https://autoracer.it/fp1-abu-dhabi-verstappen-davanti-prove-di-2027-per-mercedes-e-ferrari/",
-      "normalized_url": "https://autoracer.it/fp1-abu-dhabi-verstappen-davanti-prove-di-2027-per-mercedes-e-ferrari",
-      "source_id": "autoracer",
-      "source_name": "AutoRacer.it",
-      "publication_date": "2026-12-04T10:38:01+00:00",
-      "collection_date": "2026-12-04T17:12:31.790679+00:00",
-      "thumbnail_url": null,
-      "description": "Ad Abu Dhabi è andata in scena una prima sessione di prove libere che sa di futuro, con team come Mercedes e Ferrari che si sono dedicati ad alcune simulazioni in chiave 2027. A catturare l’attenzione, la versione ‘macarena’ dell’ala posteriore montata sulla stella a tre punte di Vesti, così come una SF-26 spogliata del […] L'articolo FP1 Abu Dhabi: Verstappen davanti, prove di 2027 per Mercedes e Ferrari proviene da AutoRacer.it .",
-      "original_language": "it",
-      "category": "Technical News",
-      "persian_summary": null,
-      "cluster_id": "9804d76b5fae281e"
-    },
-    {
-      "id": "26428f1fd0e4c54c4e2a",
-      "original_title": "Abu Dhabi Grand Prix: Friday Free 1 - Times",
-      "translated_title": "",
-      "original_url": "https://www.pitpass.com/84332/Abu-Dhabi-Grand-Prix-Friday-Free-1-Times",
-      "normalized_url": "https://pitpass.com/84332/Abu-Dhabi-Grand-Prix-Friday-Free-1-Times",
-      "source_id": "pitpass",
-      "source_name": "Pitpass",
-      "publication_date": "2026-12-04T10:37:00+00:00",
-      "collection_date": "2026-12-04T17:12:32.234786+00:00",
-      "thumbnail_url": null,
-      "description": "Times from today's opening free practice session for the Etihad Airways Abu Dhabi Grand Prix.",
-      "original_language": "en",
-      "category": "Race Weekend",
-      "persian_summary": null,
-      "cluster_id": "f12174f2d6fd960a"
-    },
-    {
-      "id": "dc11eb72a27a09adae88",
-      "original_title": "F1 2026 Abu Dhabi Grand Prix practice results",
-      "translated_title": "",
-      "original_url": "https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-practice-results/",
-      "normalized_url": "https://the-race.com/formula-1/f1-abu-dhabi-grand-prix-practice-results",
-      "source_id": "therace",
-      "source_name": "The Race",
-      "publication_date": "2026-12-04T10:33:43+00:00",
-      "collection_date": "2026-12-04T17:12:31.891076+00:00",
-      "thumbnail_url": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459238_HiRes-2.jpg",
-      "description": "Max Verstappen & Lando Norris were fastest in the Friday practice sessions for F1's season-ending Abu Dhabi Grand Prix",
-      "original_language": "en",
-      "category": "Race Weekend",
-      "persian_summary": null,
-      "cluster_id": "4f571b8fb6b34420"
     }
   ]
 }
