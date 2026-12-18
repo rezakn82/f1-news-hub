@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-17T23:54:51.149480+00:00",
+  "last_global_update": "2026-12-18T05:06:00.540789+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 7
     },
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 93
     },
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 47
     },
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 37
     },
@@ -72,10 +72,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
-      "articles_count": 79
+      "articles_count": 80
     },
     {
       "source_id": "planetf1",
@@ -87,8 +87,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 101
     },
@@ -102,10 +102,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
-      "articles_count": 22
+      "articles_count": 21
     },
     {
       "source_id": "f1technical",
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 36
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 32
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 21
     },
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 10
     },
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 15
     },
@@ -237,13 +237,30 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-17T23:54:51.149480+00:00",
-      "last_success": "2026-12-17T23:54:51.149480+00:00",
+      "last_checked": "2026-12-18T05:06:00.540789+00:00",
+      "last_success": "2026-12-18T05:06:00.540789+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "fb138b29fd9c0e9ef16a",
+      "original_title": "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2026-12-18T04:25:32+00:00",
+      "collection_date": "2026-12-18T05:05:56.779232+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/2Qedk3J2/s6/jack-doohan-vantelin-team-tom-.jpg",
+      "description": "Former Formula 1 driver Jack Doohan will embark on a full-season programme with Toyota in Japan’s Super GT series. The Australian will drive a Toyota Supra for Team SARD in the flagship GT500 category, sharing the #39 entry with 2021 champion Yuhi Sekiguchi. Doohan recently took part in a Super Formula test at Suzuka for TOM’S, having been invited by Toyota to sample the SF-23. This ... Keep reading",
+      "original_language": "en",
+      "category": "Latest News",
+      "persian_summary": null,
+      "cluster_id": "4713d541f4fa72ab"
+    },
     {
       "id": "3046f2791f3ffe2a3c91",
       "original_title": "Inside the Ferrari media summit days after Vasseur’s departure",
@@ -8726,23 +8743,6 @@
       "category": "FIA & Regulations",
       "persian_summary": null,
       "cluster_id": "f2b8c8d12ac546ca"
-    },
-    {
-      "id": "05b7525ef0f12881550d",
-      "original_title": "F1, Hankook guarda al prossimo bando gomme, Pirelli aspetta la FIA",
-      "translated_title": "",
-      "original_url": "https://autoracer.it/f1-hankook-guarda-al-prossimo-bando-gomme-pirelli-aspetta-la-fia/",
-      "normalized_url": "https://autoracer.it/f1-hankook-guarda-al-prossimo-bando-gomme-pirelli-aspetta-la-fia",
-      "source_id": "autoracer",
-      "source_name": "AutoRacer.it",
-      "publication_date": "2026-12-11T08:50:36+00:00",
-      "collection_date": "2026-12-12T02:40:50.683831+00:00",
-      "thumbnail_url": null,
-      "description": "Hankook tiene aperta la porta alla Formula 1. «La procedura di gara non è ancora iniziata e non è stata presa alcuna decisione, continuiamo a valutare diverse opportunità di sponsorizzazione nel motorsport, compresa la Formula 1», ha dichiarato un portavoce di Hankook ad AutoRacer. Il costruttore coreano ha ricordato il proprio impegno nel motorsport internazionale […] L'articolo F1, Hankook guarda al prossimo bando gomme, Pirelli aspetta la FIA proviene da AutoRacer.it .",
-      "original_language": "it",
-      "category": "FIA & Regulations",
-      "persian_summary": null,
-      "cluster_id": "70a8118e38bc0f77"
     }
   ]
 }
