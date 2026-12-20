@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-20T17:52:14.784332+00:00",
+  "last_global_update": "2026-12-20T21:28:50.713807+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
       "articles_count": 7
     },
@@ -25,10 +25,10 @@
       "logo_text": "FP",
       "accent_color": "#dc2626",
       "enabled": true,
-      "status": "Online",
-      "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "status": "Error",
+      "active_method": "Unavailable",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": null,
       "last_error": null,
       "articles_count": 90
     },
@@ -42,10 +42,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
-      "articles_count": 61
+      "articles_count": 60
     },
     {
       "source_id": "motorsport_it",
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
       "articles_count": 35
     },
@@ -72,8 +72,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
       "articles_count": 82
     },
@@ -87,10 +87,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
-      "articles_count": 95
+      "articles_count": 96
     },
     {
       "source_id": "autoracer",
@@ -100,10 +100,10 @@
       "logo_text": "AR",
       "accent_color": "#ef4444",
       "enabled": true,
-      "status": "Online",
-      "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "status": "Error",
+      "active_method": "Unavailable",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": null,
       "last_error": null,
       "articles_count": 21
     },
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 1
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
       "articles_count": 38
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
       "articles_count": 27
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
       "articles_count": 18
     },
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
       "articles_count": 7
     },
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
       "articles_count": 18
     },
@@ -237,13 +237,30 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-20T17:52:14.784332+00:00",
-      "last_success": "2026-12-20T17:52:14.784332+00:00",
+      "last_checked": "2026-12-20T21:28:50.713807+00:00",
+      "last_success": "2026-12-20T21:28:50.713807+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "97f2f42fdced1033477e",
+      "original_title": "The ‘bogey track’ curse that followed Oscar Piastri in F1 2026",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
+      "normalized_url": "https://planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2026-12-20T20:01:07+00:00",
+      "collection_date": "2026-12-20T21:28:43.417985+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/20101543/oscar-piastri-mclaren-bogey-tracks-120x120.jpg",
+      "description": "\"It's not surprising that it's been a more challenging season.\"",
+      "original_language": "en",
+      "category": "Driver News",
+      "persian_summary": null,
+      "cluster_id": "ba4e7c7e8e56cff1"
+    },
     {
       "id": "908b31e007f79d49e018",
       "original_title": "Liam Lawson save in spotlight as Racing Bulls boss wins Sky F1 award",
@@ -872,6 +889,23 @@
       "category": "Driver News",
       "persian_summary": null,
       "cluster_id": "6b5ffc55922fb1c2"
+    },
+    {
+      "id": "b8ddc462d9fbbede06ed",
+      "original_title": "Antonelli e Iapichino al Concerto di Natale in Senato: premiati con la campanella d'oro",
+      "translated_title": "",
+      "original_url": "https://sport.sky.it/formula-1/2026/12/20/kimi-antonelli-larissa-iapichino-senato-concerto-oggi-foto",
+      "normalized_url": "https://sport.sky.it/formula-1/2026/12/20/kimi-antonelli-larissa-iapichino-senato-concerto-oggi-foto",
+      "source_id": "skysport_f1_it",
+      "source_name": "Sky Sport F1 IT",
+      "publication_date": "2026-12-20T00:00:00+00:00",
+      "collection_date": "2026-12-20T21:28:43.490121+00:00",
+      "thumbnail_url": null,
+      "description": "",
+      "original_language": "it",
+      "category": "Driver News",
+      "persian_summary": null,
+      "cluster_id": "89705ecc2644e367"
     },
     {
       "id": "ae9e825a0b9856ca62ae",
@@ -8709,40 +8743,6 @@
       "category": "Race Weekend",
       "persian_summary": null,
       "cluster_id": "7dc8d8738f0cb7e4"
-    },
-    {
-      "id": "ca8250f1e6611ca04dae",
-      "original_title": "F1, dimissioni Vasseur: \"Scelta per motivi personali, porterò la Ferrari sempre con me\"",
-      "translated_title": "",
-      "original_url": "https://sport.sky.it/formula-1/2026/12/14/vasseur-ferrari-dimissioni-comunicato",
-      "normalized_url": "https://sport.sky.it/formula-1/2026/12/14/vasseur-ferrari-dimissioni-comunicato",
-      "source_id": "skysport_f1_it",
-      "source_name": "Sky Sport F1 IT",
-      "publication_date": "2026-12-14T00:00:00+00:00",
-      "collection_date": "2026-12-15T07:50:35.130500+00:00",
-      "thumbnail_url": null,
-      "description": "",
-      "original_language": "it",
-      "category": "Team News",
-      "persian_summary": null,
-      "cluster_id": "da86daa7b8297bc3"
-    },
-    {
-      "id": "9f2f28f5d6652dfd00b4",
-      "original_title": "F1, Vasseur lascia la Ferrari: risultati a confronto con gli altri team principal",
-      "translated_title": "",
-      "original_url": "https://sport.sky.it/formula-1/f1-ferrari-vasseur-team-principal-risultati-confronto",
-      "normalized_url": "https://sport.sky.it/formula-1/f1-ferrari-vasseur-team-principal-risultati-confronto",
-      "source_id": "skysport_f1_it",
-      "source_name": "Sky Sport F1 IT",
-      "publication_date": "2026-12-14T00:00:00+00:00",
-      "collection_date": "2026-12-15T07:50:35.130500+00:00",
-      "thumbnail_url": null,
-      "description": "",
-      "original_language": "it",
-      "category": "Race Weekend",
-      "persian_summary": null,
-      "cluster_id": "981779d9e8467fbb"
     }
   ]
 }
