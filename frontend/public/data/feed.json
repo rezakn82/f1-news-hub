@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-21T00:45:15.229854+00:00",
+  "last_global_update": "2026-12-21T06:28:11.309597+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 7
     },
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 90
     },
@@ -42,10 +42,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
-      "articles_count": 59
+      "articles_count": 58
     },
     {
       "source_id": "motorsport_it",
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 35
     },
@@ -72,8 +72,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 83
     },
@@ -87,10 +87,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
-      "articles_count": 96
+      "articles_count": 97
     },
     {
       "source_id": "autoracer",
@@ -102,8 +102,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 21
     },
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 1
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 38
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 27
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 18
     },
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 7
     },
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 18
     },
@@ -237,13 +237,30 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T00:45:15.229854+00:00",
-      "last_success": "2026-12-21T00:45:15.229854+00:00",
+      "last_checked": "2026-12-21T06:28:11.309597+00:00",
+      "last_success": "2026-12-21T06:28:11.309597+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "a66891fe86c3ef718cf7",
+      "original_title": "Max Verstappen named best driver in F1 history as Lewis Hamilton defeated",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
+      "normalized_url": "https://planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2026-12-21T06:01:48+00:00",
+      "collection_date": "2026-12-21T06:28:10.111382+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15100637/max-verstappen-f1-greatest-driver-120x120.jpg",
+      "description": "Some of the sport's greatest names didn't make the cut.",
+      "original_language": "en",
+      "category": "Driver News",
+      "persian_summary": null,
+      "cluster_id": "7dedc07818125d82"
+    },
     {
       "id": "58b5a3c4f4fb86d02c72",
       "original_title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
@@ -8726,23 +8743,6 @@
       "category": "Team News",
       "persian_summary": null,
       "cluster_id": "7dc8d8738f0cb7e4"
-    },
-    {
-      "id": "0c97bf5c59abcc6bc60b",
-      "original_title": "Vasseur, addio Ferrari: i motivi personali e gli altri (possibili) perché della scelta",
-      "translated_title": "",
-      "original_url": "https://sport.sky.it/formula-1/2026/12/14/vasseur-dimissioni-ferrari-motivi",
-      "normalized_url": "https://sport.sky.it/formula-1/2026/12/14/vasseur-dimissioni-ferrari-motivi",
-      "source_id": "skysport_f1_it",
-      "source_name": "Sky Sport F1 IT",
-      "publication_date": "2026-12-14T00:00:00+00:00",
-      "collection_date": "2026-12-15T07:50:35.130500+00:00",
-      "thumbnail_url": null,
-      "description": "",
-      "original_language": "it",
-      "category": "Team News",
-      "persian_summary": null,
-      "cluster_id": "da86daa7b8297bc3"
     }
   ]
 }
