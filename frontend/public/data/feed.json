@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-21T23:10:09.417116+00:00",
+  "last_global_update": "2026-12-22T04:00:20.654705+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
       "articles_count": 6
     },
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
       "articles_count": 90
     },
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
       "articles_count": 48
     },
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
       "articles_count": 36
     },
@@ -72,10 +72,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
-      "articles_count": 86
+      "articles_count": 85
     },
     {
       "source_id": "planetf1",
@@ -87,8 +87,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
       "articles_count": 100
     },
@@ -100,10 +100,10 @@
       "logo_text": "AR",
       "accent_color": "#ef4444",
       "enabled": true,
-      "status": "Online",
-      "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "status": "Error",
+      "active_method": "Unavailable",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": null,
       "last_error": null,
       "articles_count": 22
     },
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
       "articles_count": 41
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
       "articles_count": 27
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
       "articles_count": 18
     },
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
       "articles_count": 7
     },
@@ -222,10 +222,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
-      "articles_count": 19
+      "articles_count": 20
     },
     {
       "source_id": "f1_insider",
@@ -237,8 +237,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-21T23:10:09.417116+00:00",
-      "last_success": "2026-12-21T23:10:09.417116+00:00",
+      "last_checked": "2026-12-22T04:00:20.654705+00:00",
+      "last_success": "2026-12-22T04:00:20.654705+00:00",
       "last_error": null,
       "articles_count": 0
     }
@@ -4000,6 +4000,23 @@
       "category": "Team News",
       "persian_summary": null,
       "cluster_id": "52a1927fde683ceb"
+    },
+    {
+      "id": "2ce5963db71645402610",
+      "original_title": "A further update from John Elkann",
+      "translated_title": "",
+      "original_url": "https://www.pitpass.com/84418/A-further-update-from-John-Elkann",
+      "normalized_url": "https://pitpass.com/84418/A-further-update-from-John-Elkann",
+      "source_id": "pitpass",
+      "source_name": "Pitpass",
+      "publication_date": "2026-12-17T19:45:00+00:00",
+      "collection_date": "2026-12-22T04:00:19.226426+00:00",
+      "thumbnail_url": null,
+      "description": "Additional statement from Ferrari Chairman, John Elkann poses more questions than answers.",
+      "original_language": "en",
+      "category": "Team News",
+      "persian_summary": null,
+      "cluster_id": "d87420fbd0de7379"
     },
     {
       "id": "1c5c12f1ba90e565bd6b",
@@ -8726,23 +8743,6 @@
       "category": "Driver News",
       "persian_summary": null,
       "cluster_id": "0f2efce4bfc37028"
-    },
-    {
-      "id": "6559b742014a7a0dab26",
-      "original_title": "What Fred Vasseur said about 2027 and Lewis Hamilton before Ferrari resignation",
-      "translated_title": "",
-      "original_url": "https://www.motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "normalized_url": "https://motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725",
-      "source_id": "motorsport_en",
-      "source_name": "Motorsport.com",
-      "publication_date": "2026-12-14T10:58:43+00:00",
-      "collection_date": "2026-12-15T07:50:34.293739+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10882725-b704-2.jpg",
-      "description": "Fred Vasseur's final week as Ferrari team principal was spent talking about building for the 2027 Formula 1 season and about Lewis Hamilton, eight days before his resignation. The Maranello outfit announced on Monday that it had accepted Vasseur's resignation with immediate effect, with the Frenchman citing personal reasons and chief executive Benedetto Vigna taking interim charge of the ... Keep reading",
-      "original_language": "en",
-      "category": "Transfers & Rumors",
-      "persian_summary": null,
-      "cluster_id": "981779d9e8467fbb"
     }
   ]
 }
