@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-22T22:58:51.441902+00:00",
+  "last_global_update": "2026-12-23T03:16:22.023809+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 5
     },
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 88
     },
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 44
     },
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 37
     },
@@ -72,8 +72,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 84
     },
@@ -87,8 +87,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 102
     },
@@ -102,8 +102,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 22
     },
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 44
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 30
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 17
     },
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 7
     },
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 20
     },
@@ -237,8 +237,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-22T22:58:51.441902+00:00",
-      "last_success": "2026-12-22T22:58:51.441902+00:00",
+      "last_checked": "2026-12-23T03:16:22.023809+00:00",
+      "last_success": "2026-12-23T03:16:22.023809+00:00",
       "last_error": null,
       "articles_count": 0
     }
