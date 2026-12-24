@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-24T17:23:04.788871+00:00",
+  "last_global_update": "2026-12-24T22:05:35.346084+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
       "articles_count": 2
     },
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
       "articles_count": 85
     },
@@ -42,10 +42,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
-      "articles_count": 46
+      "articles_count": 44
     },
     {
       "source_id": "motorsport_it",
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
       "articles_count": 38
     },
@@ -72,10 +72,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
-      "articles_count": 97
+      "articles_count": 98
     },
     {
       "source_id": "planetf1",
@@ -87,10 +87,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
-      "articles_count": 102
+      "articles_count": 103
     },
     {
       "source_id": "autoracer",
@@ -102,8 +102,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
       "articles_count": 19
     },
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
       "articles_count": 44
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
       "articles_count": 26
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
       "articles_count": 17
     },
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
       "articles_count": 9
     },
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
       "articles_count": 15
     },
@@ -237,13 +237,64 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-24T17:23:04.788871+00:00",
-      "last_success": "2026-12-24T17:23:04.788871+00:00",
+      "last_checked": "2026-12-24T22:05:35.346084+00:00",
+      "last_success": "2026-12-24T22:05:35.346084+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "b9733bb59e3db7014c90",
+      "original_title": "Lindblad’s true feelings emerge on Liam Lawson Racing Bulls stay",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/news/liam-lawson-racing-bulls-arvid-lindblad-reaction",
+      "normalized_url": "https://planetf1.com/news/liam-lawson-racing-bulls-arvid-lindblad-reaction",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2026-12-24T19:05:44+00:00",
+      "collection_date": "2026-12-24T22:05:31.834141+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/24141227/liam-lawson-arvid-lindblad-racing-bulls-brazil-2026-planetf1-120x120.jpg",
+      "description": "Liam Lawson was retained by Racing Bulls for F1 2027. Teammate Arvid Lindblad shared his true feelings on that announcement.",
+      "original_language": "en",
+      "category": "Transfers & Rumors",
+      "persian_summary": null,
+      "cluster_id": "0904806f44626fe6"
+    },
+    {
+      "id": "f6093f88138a35642692",
+      "original_title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2026-12-24T18:00:03+00:00",
+      "collection_date": "2026-12-24T22:05:31.558906+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/6b8jBjj2/s6/lewis-hamilton-ferrari-a10884758-b708-2.jpg",
+      "description": "Seven-time Formula 1 champion Lewis Hamilton was asked to sign something a little different in Las Vegas last month, as fans held out US dollar bills for his autograph. Footage of the moment was posted on Instagram in the lead-up to the Las Vegas Grand Prix. It shows the Ferrari driver signing autographs for fans when one person in the crowd reaches out with some US dollar bills. “For me? ... Keep reading",
+      "original_language": "en",
+      "category": "Transfers & Rumors",
+      "persian_summary": null,
+      "cluster_id": "b552d47b80a10aa9"
+    },
+    {
+      "id": "e13fc91beb0dd64fd530",
+      "original_title": "Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2026-12-24T17:30:03+00:00",
+      "collection_date": "2026-12-24T22:05:31.558906+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/25dLGwM0/s6/max-verstappen-red-bull-racing-a10884769-b707-2.jpg",
+      "description": "Some of Red Bull’s rivals “did well politically” to secure extra engine upgrades in 2026, according to Sky Sports analyst and former Aston Martin Formula 1 strategist Bernie Collins. Red Bull Powertrains, which builds its engine with Ford and was new to the grid in 2026, emerged as the benchmark under the FIA’s new system of additional development and upgrade opportunities (ADUO), which ... Keep reading",
+      "original_language": "en",
+      "category": "FIA & Regulations",
+      "persian_summary": null,
+      "cluster_id": "f5ceafb8698728b7"
+    },
     {
       "id": "8ae6c959ce1ac60a3097",
       "original_title": "Jolyon Palmer hands out his awards after a dramatic 2026 season",
@@ -8692,57 +8743,6 @@
       "category": "Driver News",
       "persian_summary": null,
       "cluster_id": "52a1927fde683ceb"
-    },
-    {
-      "id": "2cabb885f99fd4b98f8c",
-      "original_title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
-      "translated_title": "",
-      "original_url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "normalized_url": "https://motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944",
-      "source_id": "motorsport_en",
-      "source_name": "Motorsport.com",
-      "publication_date": "2026-12-16T00:30:16+00:00",
-      "collection_date": "2026-12-16T03:40:08.691070+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10882944-b704-2.jpg",
-      "description": "Fred Vasseur’s sudden resignation on 14 December shook Maranello, yet Lewis Hamilton still controls how long his Ferrari chapter runs. Speaking on Sky Sports News hours after Vasseur stepped down citing \"personal reasons\", former Formula 1 driver and Sky pundit Martin Brundle reiterated that the 41-year-old’s Ferrari deal - currently running through 2027 - includes a unilateral driver ... Keep reading",
-      "original_language": "en",
-      "category": "Transfers & Rumors",
-      "persian_summary": null,
-      "cluster_id": "52a1927fde683ceb"
-    },
-    {
-      "id": "0fc0064f6e294be2e663",
-      "original_title": "Ferrari, Vigna: \"Nuovo team principal, la scelta coinvolge solo Elkann e me\"",
-      "translated_title": "",
-      "original_url": "https://sport.sky.it/formula-1/2026/12/16/f1-vigna-ferrari-intervista-vanzini",
-      "normalized_url": "https://sport.sky.it/formula-1/2026/12/16/f1-vigna-ferrari-intervista-vanzini",
-      "source_id": "skysport_f1_it",
-      "source_name": "Sky Sport F1 IT",
-      "publication_date": "2026-12-16T00:00:00+00:00",
-      "collection_date": "2026-12-16T22:36:04.295999+00:00",
-      "thumbnail_url": null,
-      "description": "",
-      "original_language": "it",
-      "category": "Team News",
-      "persian_summary": null,
-      "cluster_id": "0d5260d49bf231fb"
-    },
-    {
-      "id": "33809726b1d1edb7d40b",
-      "original_title": "Domenicali, lettera ai tifosi di Formula 1: \"Emozione Kimi, nel 2027 nuove sfide\"",
-      "translated_title": "",
-      "original_url": "https://sport.sky.it/formula-1/2026/12/16/f1-domenicali-lettera-tifosi",
-      "normalized_url": "https://sport.sky.it/formula-1/2026/12/16/f1-domenicali-lettera-tifosi",
-      "source_id": "skysport_f1_it",
-      "source_name": "Sky Sport F1 IT",
-      "publication_date": "2026-12-16T00:00:00+00:00",
-      "collection_date": "2026-12-16T14:54:52.236093+00:00",
-      "thumbnail_url": null,
-      "description": "",
-      "original_language": "it",
-      "category": "Transfers & Rumors",
-      "persian_summary": null,
-      "cluster_id": "cc3bedcfa2925850"
     }
   ]
 }
