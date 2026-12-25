@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-25T16:52:57.530047+00:00",
+  "last_global_update": "2026-12-25T21:55:16.214761+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
       "articles_count": 2
     },
@@ -27,10 +27,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
-      "articles_count": 83
+      "articles_count": 82
     },
     {
       "source_id": "skysport_f1_it",
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
       "articles_count": 45
     },
@@ -57,10 +57,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
-      "articles_count": 38
+      "articles_count": 39
     },
     {
       "source_id": "motorsport_en",
@@ -72,10 +72,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
-      "articles_count": 103
+      "articles_count": 102
     },
     {
       "source_id": "planetf1",
@@ -87,10 +87,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
-      "articles_count": 103
+      "articles_count": 104
     },
     {
       "source_id": "autoracer",
@@ -100,12 +100,12 @@
       "logo_text": "AR",
       "accent_color": "#ef4444",
       "enabled": true,
-      "status": "Error",
-      "active_method": "Unavailable",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": null,
+      "status": "Online",
+      "active_method": "RSS/Atom Feed",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
-      "articles_count": 18
+      "articles_count": 19
     },
     {
       "source_id": "f1technical",
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
       "articles_count": 39
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
       "articles_count": 27
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
       "articles_count": 17
     },
@@ -205,12 +205,12 @@
       "logo_text": "RF",
       "accent_color": "#6366f1",
       "enabled": true,
-      "status": "Error",
-      "active_method": "Unavailable",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": null,
+      "status": "Online",
+      "active_method": "RSS/Atom Feed",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
-      "articles_count": 10
+      "articles_count": 9
     },
     {
       "source_id": "pitpass",
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
       "articles_count": 15
     },
@@ -237,13 +237,47 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-25T16:52:57.530047+00:00",
-      "last_success": "2026-12-25T16:52:57.530047+00:00",
+      "last_checked": "2026-12-25T21:55:16.214761+00:00",
+      "last_success": "2026-12-25T21:55:16.214761+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "6858d722807f4aa20802",
+      "original_title": "Come la F1 ha influenzato la nuova serie di Harry Potter",
+      "translated_title": "",
+      "original_url": "https://it.motorsport.com/f1/news/come-la-f1-ha-influenzato-la-nuova-serie-di-harry-potter-/10884943/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+      "normalized_url": "https://it.motorsport.com/f1/news/come-la-f1-ha-influenzato-la-nuova-serie-di-harry-potter-/10884943",
+      "source_id": "motorsport_it",
+      "source_name": "Motorsport.com IT",
+      "publication_date": "2026-12-25T17:58:45+00:00",
+      "collection_date": "2026-12-25T21:55:11.078758+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/6n7b4xg0/s6/harry-potter.jpg",
+      "description": "Il giorno di Natale è sempre una giornata speciale in tutto il mondo: dopo la Vigilia, arriva il momento di ricevere i primi regali di un periodo da trascorrere con la famiglia e con le persone più care. Ma il 25 dicembre di questo 2026 ha un significato ancora più marcato per i fan di \"Harry Potter\". La mitica franchise di libri di J.K. Rowling, che ha conquistato molti più seguaci con la ... Continua a leggere",
+      "original_language": "it",
+      "category": "Latest News",
+      "persian_summary": null,
+      "cluster_id": "2fd9ccd46013eaaf"
+    },
+    {
+      "id": "9076f949e465d84f529c",
+      "original_title": "Fernando Alonso drops Indy 500 tease as true Dakar 2027 intentions emerge",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/news/fernando-alonso-indy-500-return",
+      "normalized_url": "https://planetf1.com/news/fernando-alonso-indy-500-return",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2026-12-25T17:01:54+00:00",
+      "collection_date": "2026-12-25T21:55:11.358214+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/25143504/fernando-alonso-aston-martin-mexico-2026-planetf1-120x120.jpg",
+      "description": "Fernando Alonso made his feelings clear on another Indy 500 bid, while clarifying the intentions behind his Dakar Rally comeback.",
+      "original_language": "en",
+      "category": "Transfers & Rumors",
+      "persian_summary": null,
+      "cluster_id": "f6d6784a3e069b67"
+    },
     {
       "id": "baf53c70b7cb6976453f",
       "original_title": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
@@ -396,6 +430,23 @@
       "category": "Driver News",
       "persian_summary": null,
       "cluster_id": "ca27d8b3ab1bb4bd"
+    },
+    {
+      "id": "638d3d0a71b17a4bc2fb",
+      "original_title": "Ferrari SF-27: il nuovo telaio più leggero é stato omologato",
+      "translated_title": "",
+      "original_url": "https://autoracer.it/ferrari-sf-27-nuovo-telaio-piu-leggero-e-stato-omologato/",
+      "normalized_url": "https://autoracer.it/ferrari-sf-27-nuovo-telaio-piu-leggero-e-stato-omologato",
+      "source_id": "autoracer",
+      "source_name": "AutoRacer.it",
+      "publication_date": "2026-12-25T10:16:49+00:00",
+      "collection_date": "2026-12-25T21:55:11.666191+00:00",
+      "thumbnail_url": null,
+      "description": "La Ferrari si appresta a concludere il 2026 con la ricerca del nuovo team principal che rimane la principale priorità di Benedetto Vigna. Parallelamente alle vicende legate alla riorganizzazione interna della Gestione Sportiva, il lavoro sulla monoposto 2027 è proseguito secondo i programmi fino al 23 dicembre, giorno in cui sono iniziate le ferie natalizie. […] L'articolo Ferrari SF-27: il nuovo telaio più leggero é stato omologato proviene da AutoRacer.it .",
+      "original_language": "it",
+      "category": "Technical News",
+      "persian_summary": null,
+      "cluster_id": "1e3225f3b803cdf1"
     },
     {
       "id": "6649c7e2485f3b46a91d",
@@ -8692,57 +8743,6 @@
       "category": "Latest News",
       "persian_summary": null,
       "cluster_id": "cf15059488bb6d8f"
-    },
-    {
-      "id": "9fa3205c60d7fd018068",
-      "original_title": "Why Ferrari's deficit in F1 is not just about power",
-      "translated_title": "",
-      "original_url": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "normalized_url": "https://motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135",
-      "source_id": "motorsport_en",
-      "source_name": "Motorsport.com",
-      "publication_date": "2026-12-16T09:37:13+00:00",
-      "collection_date": "2026-12-16T14:54:51.436375+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/27NoL3v0/s6/charles-leclerc-ferrari-lando-.jpg",
-      "description": "According to Lewis Hamilton, Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better, a view shared by several of its rivals. Last summer, Lando Norris even suggested that the Scuderia would “embarrass” the opposition with a more competitive engine. The reality, however, is considerably more complex than that, as its now former team ... Keep reading",
-      "original_language": "en",
-      "category": "Technical News",
-      "persian_summary": null,
-      "cluster_id": "957ba1f40fb08d78"
-    },
-    {
-      "id": "714672e16a78e7a45c17",
-      "original_title": "Domenicali claims he is “protecting this sport” in letter to Formula 1 fans | Formula 1",
-      "translated_title": "",
-      "original_url": "https://www.racefans.net/2026/12/16/domenicali-claims-he-is-protecting-the-sport-in-letter-to-formula-1-fans/",
-      "normalized_url": "https://racefans.net/2026/12/16/domenicali-claims-he-is-protecting-the-sport-in-letter-to-formula-1-fans",
-      "source_id": "racefans",
-      "source_name": "RaceFans",
-      "publication_date": "2026-12-16T09:28:08+00:00",
-      "collection_date": "2026-12-16T14:54:53.247973+00:00",
-      "thumbnail_url": null,
-      "description": "At the end of a season in which drivers criticised the lack of authenticity in the racing, Stefano Domenicali claimed he is \"protecting this sport\".",
-      "original_language": "en",
-      "category": "Latest News",
-      "persian_summary": null,
-      "cluster_id": "6d0c36c9426082c0"
-    },
-    {
-      "id": "c252d1e8419d2280cbf2",
-      "original_title": "Lambiase: “Nei team radio con Verstappen in Ungheria nel 2024 non sono stato professionale e me ne rammarico”",
-      "translated_title": "",
-      "original_url": "https://www.formulapassion.it/f1/f1-news/lambiase-team-radio-verstappen-gp-ungheria-2024-non-fui-professionale-mi-rincresce",
-      "normalized_url": "https://formulapassion.it/f1/f1-news/lambiase-team-radio-verstappen-gp-ungheria-2024-non-fui-professionale-mi-rincresce",
-      "source_id": "formulapassion",
-      "source_name": "FormulaPassion",
-      "publication_date": "2026-12-16T09:25:00+00:00",
-      "collection_date": "2026-12-16T14:54:51.517216+00:00",
-      "thumbnail_url": null,
-      "description": "Una domenica no può capitare a tutti, anche alla coppia Lambiase-Verstappen",
-      "original_language": "it",
-      "category": "Driver News",
-      "persian_summary": null,
-      "cluster_id": "659c08e807ad1b5c"
     }
   ]
 }
