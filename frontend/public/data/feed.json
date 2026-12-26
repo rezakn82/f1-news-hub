@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-26T15:39:19.029267+00:00",
+  "last_global_update": "2026-12-26T19:44:08.061398+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
       "articles_count": 1
     },
@@ -27,10 +27,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
-      "articles_count": 83
+      "articles_count": 82
     },
     {
       "source_id": "skysport_f1_it",
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "HTML DOM Parser",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
       "articles_count": 47
     },
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
       "articles_count": 39
     },
@@ -72,8 +72,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
       "articles_count": 103
     },
@@ -87,10 +87,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
-      "articles_count": 100
+      "articles_count": 102
     },
     {
       "source_id": "autoracer",
@@ -102,7 +102,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 19
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
       "articles_count": 37
     },
@@ -147,10 +147,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
-      "articles_count": 29
+      "articles_count": 28
     },
     {
       "source_id": "fia_official",
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
       "articles_count": 17
     },
@@ -207,7 +207,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 10
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
       "articles_count": 15
     },
@@ -237,13 +237,64 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-26T15:39:19.029267+00:00",
-      "last_success": "2026-12-26T15:39:19.029267+00:00",
+      "last_checked": "2026-12-26T19:44:08.061398+00:00",
+      "last_success": "2026-12-26T19:44:08.061398+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "0b54706a05187140b05e",
+      "original_title": "Jack Doohan at centre of double announcement ahead of 2027 season",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/news/jack-doohan-f1-2027-announcement",
+      "normalized_url": "https://planetf1.com/news/jack-doohan-f1-2027-announcement",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2026-12-26T19:04:24+00:00",
+      "collection_date": "2026-12-26T19:44:04.960259+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/26103720/jack-doohan-haas-f1-2026-jerez-test-120x120.jpg",
+      "description": "Jack Doohan spent the 2026 season as Haas's reserve driver.",
+      "original_language": "en",
+      "category": "Transfers & Rumors",
+      "persian_summary": null,
+      "cluster_id": "b3e50ab1dd70b208"
+    },
+    {
+      "id": "b36c5f07bd3b3e0882b9",
+      "original_title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2026-12-26T17:48:12+00:00",
+      "collection_date": "2026-12-26T19:44:04.590955+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/2dEoq5pY/s6/oscar-piastri-mclaren-a10884582-b706-2.jpg",
+      "description": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season Review Podcast, Karun Chandhok pinpointed exactly where McLaren’s intra-team battle broke open. \"Earlier in the year, he was a long way off on the Sundays,\" Chandhok said, reading straight from his season ... Keep reading",
+      "original_language": "en",
+      "category": "Driver News",
+      "persian_summary": null,
+      "cluster_id": "73b73de62932e387"
+    },
+    {
+      "id": "f3cfd9dfe2e47066224b",
+      "original_title": "Max Verstappen edges Lewis Hamilton in F1 2026 pay battle as Antonelli banks $24m bonus",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/news/max-verstappen-edges-lewis-hamilton-in-f1-2026-pay-battle-as-antonelli-banks-24m-bonus",
+      "normalized_url": "https://planetf1.com/news/max-verstappen-edges-lewis-hamilton-in-f1-2026-pay-battle-as-antonelli-banks-24m-bonus",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2026-12-26T16:08:14+00:00",
+      "collection_date": "2026-12-26T19:44:04.960259+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/26151745/max-verstappen-f1-2026-highest-earning-drivers-120x120.jpg",
+      "description": "Max Verstappen topped Forbes’ list of F1’s highest-paid drivers in 2026, edging Lewis Hamilton by just $1m.",
+      "original_language": "en",
+      "category": "Driver News",
+      "persian_summary": null,
+      "cluster_id": "8cac9a16ff9245f0"
+    },
     {
       "id": "50648a1f38d7d99346c9",
       "original_title": "Pronti al nuovo Mondiale? Date e orari: il via il 14 marzo IL CALENDARIO La F1 ha ufficializzato gli orari del calendario della stagione 2027: sempre 24 gare, con il... 09 dic - 13:00 28 foto",
@@ -8692,57 +8743,6 @@
       "category": "Team News",
       "persian_summary": null,
       "cluster_id": "249d034adb280858"
-    },
-    {
-      "id": "e0e9c82e7c40ce5d4ac0",
-      "original_title": "Cadillac F1 owners cleared from criminal investigation in United States",
-      "translated_title": "",
-      "original_url": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "normalized_url": "https://motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309",
-      "source_id": "motorsport_en",
-      "source_name": "Motorsport.com",
-      "publication_date": "2026-12-16T16:53:58+00:00",
-      "collection_date": "2026-12-16T22:36:04.185771+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/0mXyOEq6/s6/sergio-perez-cadillac-racing.jpg",
-      "description": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September. Said complaint alleged that Walter used his organisations - TWG Global, alongside Delaware Life Insurance and ... Keep reading",
-      "original_language": "en",
-      "category": "FIA & Regulations",
-      "persian_summary": null,
-      "cluster_id": "a9b6825161072b49"
-    },
-    {
-      "id": "30f4ace84cba70bf0626",
-      "original_title": "Cadillac F1 owners cleared from criminal investigation in United States",
-      "translated_title": "",
-      "original_url": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "normalized_url": "https://autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315",
-      "source_id": "autosport",
-      "source_name": "Autosport",
-      "publication_date": "2026-12-16T16:49:01+00:00",
-      "collection_date": "2026-12-16T22:36:04.537095+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/0mXywp56/s6/sergio-perez-cadillac-racing-2.jpg",
-      "description": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September. Said complaint alleged that Walter used his organisations - TWG Global, alongside Delaware Life Insurance and ... Keep reading",
-      "original_language": "en",
-      "category": "FIA & Regulations",
-      "persian_summary": null,
-      "cluster_id": "a9b6825161072b49"
-    },
-    {
-      "id": "73209fe061847db5eff6",
-      "original_title": "Ben Sulayem strizza l’occhio alla Cina: “Abbiamo un GP, un pilota, ora ci manca un team cinese”",
-      "translated_title": "",
-      "original_url": "https://www.formulapassion.it/f1/f1-news/ben-sulayem-strizza-occhio-cina-abbiamo-gp-pilota-ora-serve-team-cinese",
-      "normalized_url": "https://formulapassion.it/f1/f1-news/ben-sulayem-strizza-occhio-cina-abbiamo-gp-pilota-ora-serve-team-cinese",
-      "source_id": "formulapassion",
-      "source_name": "FormulaPassion",
-      "publication_date": "2026-12-16T16:00:40+00:00",
-      "collection_date": "2026-12-16T22:36:04.265468+00:00",
-      "thumbnail_url": null,
-      "description": "Il presidente FIA riapre la corsa per il 12° team. E ha le idee piuttosto chiare sulla provenienza geografica del costruttore che preferirebbe avere in griglia",
-      "original_language": "it",
-      "category": "FIA & Regulations",
-      "persian_summary": null,
-      "cluster_id": "44af8166850f98df"
     }
   ]
 }
