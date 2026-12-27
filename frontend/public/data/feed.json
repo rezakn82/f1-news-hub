@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-27T16:40:12.354654+00:00",
+  "last_global_update": "2026-12-27T21:04:48.703161+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
       "articles_count": 1
     },
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
       "articles_count": 81
     },
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "HTML DOM Parser",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
       "articles_count": 43
     },
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
       "articles_count": 35
     },
@@ -72,8 +72,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
       "articles_count": 105
     },
@@ -87,10 +87,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
-      "articles_count": 105
+      "articles_count": 106
     },
     {
       "source_id": "autoracer",
@@ -102,7 +102,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 18
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 8
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
       "articles_count": 35
     },
@@ -147,10 +147,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
-      "articles_count": 26
+      "articles_count": 25
     },
     {
       "source_id": "fia_official",
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
       "articles_count": 17
     },
@@ -207,7 +207,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 11
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
       "articles_count": 15
     },
@@ -237,13 +237,30 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T16:40:12.354654+00:00",
-      "last_success": "2026-12-27T16:40:12.354654+00:00",
+      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_success": "2026-12-27T21:04:48.703161+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "4d96705623c0c7cdade4",
+      "original_title": "Oscar Piastri at odds with McLaren over F1 2026 difficulties",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/news/oscar-piastri-mclaren-f1-2026-difficulties",
+      "normalized_url": "https://planetf1.com/news/oscar-piastri-mclaren-f1-2026-difficulties",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2026-12-27T18:09:17+00:00",
+      "collection_date": "2026-12-27T21:04:42.513485+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/27153241/Oscar-Piastri-McLaren-2-120x120.jpg",
+      "description": "Oscar Piastri had a hard time adapting to F1's new 2026 cars.",
+      "original_language": "en",
+      "category": "Driver News",
+      "persian_summary": null,
+      "cluster_id": "a79bca4c88ffb55d"
+    },
     {
       "id": "202d11d7154fc3f6d181",
       "original_title": "The F1 drivers' best side quests of 2026",
@@ -8724,23 +8741,6 @@
       "description": "After being elevated to the Red Bull line-up in his sophomore year, the Frenchman has perhaps been more of a match for Max Verstappen than most of his team-mates across the past few seasons. Underpinned by exceptional qualifying pace, Hadjar enjoyed a strong first year with Red Bull despite missing three races due to injury. A podium in Monaco – albeit one taken away and then re-awarded ... Keep reading",
       "original_language": "en",
       "category": "Transfers & Rumors",
-      "persian_summary": null,
-      "cluster_id": "6d4b69d7c5aa25c9"
-    },
-    {
-      "id": "6e803ac81461fd267f12",
-      "original_title": "Autosport Top 50 of 2026: #13 George Russell",
-      "translated_title": "",
-      "original_url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "normalized_url": "https://autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279",
-      "source_id": "autosport",
-      "source_name": "Autosport",
-      "publication_date": "2026-12-17T08:16:35+00:00",
-      "collection_date": "2026-12-17T09:38:15.454555+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/6b8Z4Jw2/s6/top-50-2026-dotcom13.jpg",
-      "description": "Russell began 2026 as favourite to win the drivers’ championship but the season soon unravelled. Some of it was bad luck – a safety car deployment just after he pitted in Japan, engine failures at Barcelona and Sepang, opening-lap deployment glitches in Belgium and Mexico. With a ruleset that appeared not to suit his style, Russell was sometimes able to pull something out of the bag on ... Keep reading",
-      "original_language": "en",
-      "category": "Technical News",
       "persian_summary": null,
       "cluster_id": "6d4b69d7c5aa25c9"
     }
