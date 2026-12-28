@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-27T21:04:48.703161+00:00",
+  "last_global_update": "2026-12-28T00:57:47.312670+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
       "articles_count": 1
     },
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
       "articles_count": 81
     },
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "HTML DOM Parser",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
       "articles_count": 43
     },
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
       "articles_count": 35
     },
@@ -72,10 +72,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
-      "articles_count": 105
+      "articles_count": 106
     },
     {
       "source_id": "planetf1",
@@ -87,8 +87,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
       "articles_count": 106
     },
@@ -102,7 +102,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 18
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 8
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
       "articles_count": 35
     },
@@ -147,10 +147,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
-      "articles_count": 25
+      "articles_count": 24
     },
     {
       "source_id": "fia_official",
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
       "articles_count": 17
     },
@@ -207,7 +207,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 11
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
       "articles_count": 15
     },
@@ -237,13 +237,30 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-27T21:04:48.703161+00:00",
-      "last_success": "2026-12-27T21:04:48.703161+00:00",
+      "last_checked": "2026-12-28T00:57:47.312670+00:00",
+      "last_success": "2026-12-28T00:57:47.312670+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "f6950ae827d616897060",
+      "original_title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2026-12-27T23:47:31+00:00",
+      "collection_date": "2026-12-28T00:57:45.728515+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/YE9EZWMY/s6/lewis-hamilton-ferrari-a10884493-b704-2.jpg",
+      "description": "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion. Ask Jody Scheckter why he walked away at 30, and you get the exact opposite philosophy. Speaking on the Road To Success podcast, Ferrari’s 1979 World Champion admitted he never treated grand prix weekends as entertainment - and could not resist poking at Hamilton’s ... Keep reading",
+      "original_language": "en",
+      "category": "Race Weekend",
+      "persian_summary": null,
+      "cluster_id": "26f5ae30a71f8f63"
+    },
     {
       "id": "4d96705623c0c7cdade4",
       "original_title": "Oscar Piastri at odds with McLaren over F1 2026 difficulties",
@@ -8724,23 +8741,6 @@
       "description": "Saddled with a car that generally qualified better than it raced, Gasly had a roller-coaster season. One thing that could be said of the A526 was that it had remarkable straightline efficiency, and yet one of his best early-season finishes was at Suzuka, that great test of a driver’s fluency. To watch Gasly go through the Esses there is to watch an artist at work. There’s a quick and astute ... Keep reading",
       "original_language": "en",
       "category": "Driver News",
-      "persian_summary": null,
-      "cluster_id": "6d4b69d7c5aa25c9"
-    },
-    {
-      "id": "6f441b064f884d9a819e",
-      "original_title": "Autosport Top 50 of 2026: #19 Isack Hadjar",
-      "translated_title": "",
-      "original_url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "normalized_url": "https://autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250",
-      "source_id": "autosport",
-      "source_name": "Autosport",
-      "publication_date": "2026-12-17T08:18:08+00:00",
-      "collection_date": "2026-12-17T09:38:15.454555+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/Y9lN1OX2/s6/top-50-2026-dotcom19.jpg",
-      "description": "After being elevated to the Red Bull line-up in his sophomore year, the Frenchman has perhaps been more of a match for Max Verstappen than most of his team-mates across the past few seasons. Underpinned by exceptional qualifying pace, Hadjar enjoyed a strong first year with Red Bull despite missing three races due to injury. A podium in Monaco – albeit one taken away and then re-awarded ... Keep reading",
-      "original_language": "en",
-      "category": "Transfers & Rumors",
       "persian_summary": null,
       "cluster_id": "6d4b69d7c5aa25c9"
     }
