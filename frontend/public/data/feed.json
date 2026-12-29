@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-29T17:53:55.564764+00:00",
+  "last_global_update": "2026-12-29T23:27:16.215345+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 3
     },
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 84
     },
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 44
     },
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 37
     },
@@ -72,10 +72,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
-      "articles_count": 109
+      "articles_count": 108
     },
     {
       "source_id": "planetf1",
@@ -87,8 +87,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 103
     },
@@ -102,8 +102,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 18
     },
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 8
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 33
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 20
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 17
     },
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 12
     },
@@ -222,10 +222,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
-      "articles_count": 12
+      "articles_count": 13
     },
     {
       "source_id": "f1_insider",
@@ -237,13 +237,64 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-29T17:53:55.564764+00:00",
-      "last_success": "2026-12-29T17:53:55.564764+00:00",
+      "last_checked": "2026-12-29T23:27:16.215345+00:00",
+      "last_success": "2026-12-29T23:27:16.215345+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "3ae2ba40bc69384e7638",
+      "original_title": "How Formula 1's drivers spent Christmas during the winter shutdown",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2026-12-29T23:18:22+00:00",
+      "collection_date": "2026-12-29T23:27:12.544320+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/0rVxZXW0/s6/the-2026-f1-drivers-photo-a10885417-b708-2.jpg",
+      "description": "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season testing, the grid made the most of its quietest week of the year. Here is how F1’s stars spent Christmas 2026. The title contenders & frontrunners Kimi Antonelli (Mercedes): After a whirlwind December capped by meeting ... Keep reading",
+      "original_language": "en",
+      "category": "FIA & Regulations",
+      "persian_summary": null,
+      "cluster_id": "87f3b3c4396fa1a0"
+    },
+    {
+      "id": "a19ad704a104f099d401",
+      "original_title": "Vasseur thanks the fans",
+      "translated_title": "",
+      "original_url": "https://www.pitpass.com/84432/Vasseur-thanks-the-fans",
+      "normalized_url": "https://pitpass.com/84432/Vasseur-thanks-the-fans",
+      "source_id": "pitpass",
+      "source_name": "Pitpass",
+      "publication_date": "2026-12-29T21:35:00+00:00",
+      "collection_date": "2026-12-29T23:27:14.292365+00:00",
+      "thumbnail_url": null,
+      "description": "Days after resigning from his role as team principal at Ferrari, Fred Vasseur has issued a heartfelt message to the team's staff and fans.",
+      "original_language": "en",
+      "category": "Team News",
+      "persian_summary": null,
+      "cluster_id": "7c48f7b48039acc2"
+    },
+    {
+      "id": "f7dcca6e9dddb3904432",
+      "original_title": "Double Red Bull announcement, serious Ferrari candidate, Verstappen lands new Russell dig – roundup",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/news/red-bull-christian-horner-announcement-threat",
+      "normalized_url": "https://planetf1.com/news/red-bull-christian-horner-announcement-threat",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2026-12-29T18:07:46+00:00",
+      "collection_date": "2026-12-29T23:27:12.855474+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/29102058/christian-horner-red-bull-f1-2026-miami-grand-prix-2025-press-conference-120x120.jpg",
+      "description": "Tuesday's fast-paced F1 news wrap is go, go, go!",
+      "original_language": "en",
+      "category": "Driver News",
+      "persian_summary": null,
+      "cluster_id": "77790160e1897aaf"
+    },
     {
       "id": "f9896979a374efa56eef",
       "original_title": "Red Bull’s best and worst moments from 2026",
@@ -8692,57 +8743,6 @@
       "category": "Driver News",
       "persian_summary": null,
       "cluster_id": "66523fc763a92e6d"
-    },
-    {
-      "id": "f12a70dc91e97cefaa63",
-      "original_title": "Guenther Steiner responds to David Coulthard after surprise Ferrari statement",
-      "translated_title": "",
-      "original_url": "https://www.planetf1.com/news/guenther-steiner-david-coulthard-ferrari-team-principal",
-      "normalized_url": "https://planetf1.com/news/guenther-steiner-david-coulthard-ferrari-team-principal",
-      "source_id": "planetf1",
-      "source_name": "PlanetF1",
-      "publication_date": "2026-12-18T12:45:27+00:00",
-      "collection_date": "2026-12-18T16:51:51.728161+00:00",
-      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18115043/guenther-steiner-ferrari-badge-austin-2026-planetf1-120x120.jpg",
-      "description": "Guenther Steiner has made his feelings clear...",
-      "original_language": "en",
-      "category": "Team News",
-      "persian_summary": null,
-      "cluster_id": "61bf691e2112d20b"
-    },
-    {
-      "id": "1193e443fbe4e035242b",
-      "original_title": "Liam Lawson names his dream car and the \"trophy truck for the road\" he loves to drive",
-      "translated_title": "",
-      "original_url": "https://www.motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "normalized_url": "https://motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705",
-      "source_id": "motorsport_en",
-      "source_name": "Motorsport.com",
-      "publication_date": "2026-12-18T12:30:03+00:00",
-      "collection_date": "2026-12-18T16:51:51.616685+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/25d3gGD0/s6/liam-lawson-racing-bulls-a10883705-b708-2.jpg",
-      "description": "Racing Bulls Formula 1 driver Liam Lawson picked a 1960s classic as his dream car when a young fan quizzed him at this year's Goodwood Festival of Speed. The clip, posted on Instagram by Two Fast Bros, shows the New Zealander answering a boy's questions under a tent at the West Sussex event. The young fan quizzed the driver on three cars: the one he started with, the one he enjoys most today ... Keep reading",
-      "original_language": "en",
-      "category": "Driver News",
-      "persian_summary": null,
-      "cluster_id": "e30bbe7de1ce2f2a"
-    },
-    {
-      "id": "cc5260257a416ff7d4a8",
-      "original_title": "How a hidden doctor's stethoscope gave McLaren a boost in F1's refuelling era",
-      "translated_title": "",
-      "original_url": "https://www.motorsport.com/f1/news/how-a-hidden-doctors-stethoscope-gave-mclaren-a-boost-in-f1s-refuelling-era/10883709/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "normalized_url": "https://motorsport.com/f1/news/how-a-hidden-doctors-stethoscope-gave-mclaren-a-boost-in-f1s-refuelling-era/10883709",
-      "source_id": "motorsport_en",
-      "source_name": "Motorsport.com",
-      "publication_date": "2026-12-18T12:14:26+00:00",
-      "collection_date": "2026-12-18T16:51:51.616685+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/68y7yBB0/s6/juan-pablo-montoya-mclaren-mp4-a10883709-b706-2.jpg",
-      "description": "Formula 1 revolves around squeezing marginal gains from several areas at once. A great example of this is when McLaren found a way to gain time while refuelling its cars, all without touching the equipment every team was forced to use and through rather archaic means. Marc Priestley, who worked on the team's pitcrew in the 2000s before moving into television, told the story in a podcast clip ... Keep reading",
-      "original_language": "en",
-      "category": "Team News",
-      "persian_summary": null,
-      "cluster_id": "3c2e020166b5a31f"
     }
   ]
 }
