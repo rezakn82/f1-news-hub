@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-30T18:37:01.346541+00:00",
+  "last_global_update": "2026-12-31T00:06:43.528913+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
       "articles_count": 3
     },
@@ -27,10 +27,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
-      "articles_count": 89
+      "articles_count": 87
     },
     {
       "source_id": "skysport_f1_it",
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
       "articles_count": 35
     },
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
       "articles_count": 35
     },
@@ -72,10 +72,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
-      "articles_count": 108
+      "articles_count": 109
     },
     {
       "source_id": "planetf1",
@@ -87,10 +87,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
-      "articles_count": 107
+      "articles_count": 108
     },
     {
       "source_id": "autoracer",
@@ -102,8 +102,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
       "articles_count": 18
     },
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 8
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
       "articles_count": 30
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
       "articles_count": 21
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
       "articles_count": 17
     },
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
       "articles_count": 14
     },
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
       "articles_count": 15
     },
@@ -237,13 +237,47 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-30T18:37:01.346541+00:00",
-      "last_success": "2026-12-30T18:37:01.346541+00:00",
+      "last_checked": "2026-12-31T00:06:43.528913+00:00",
+      "last_success": "2026-12-31T00:06:43.528913+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "3d92de2bedad68bccd18",
+      "original_title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2026-12-30T20:00:04+00:00",
+      "collection_date": "2026-12-31T00:06:42.063790+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10885624-b704-2.jpg",
+      "description": "Former Formula 1 driver Eddie Irvine believes Ferrari allowed the tension between Charles Leclerc and Lewis Hamilton to play out far too publicly this year. The Ferrari team-mates had several on-track flashpoints during 2026, the most damaging of them in Mexico City, where Hamilton, starting from pole, felt their first-lap clash had cost the Maranello outfit victory and said the team needed ... Keep reading",
+      "original_language": "en",
+      "category": "Race Weekend",
+      "persian_summary": null,
+      "cluster_id": "66ff375f057bae51"
+    },
+    {
+      "id": "64b84e23630ebe3200e9",
+      "original_title": "Eye-opening Daniel Ricciardo request as Horner lifts lid on Helmut Marko theory",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/news/daniel-ricciardo-christian-horner-helmut-marko-request",
+      "normalized_url": "https://planetf1.com/news/daniel-ricciardo-christian-horner-helmut-marko-request",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2026-12-30T19:03:19+00:00",
+      "collection_date": "2026-12-31T00:06:42.260840+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/30111719/daniel-ricciardo-red-bull-f1-2026-helmut-marko-monaco-grand-prix-2016-podium-120x120.jpg",
+      "description": "\"Daniel sensed his time was coming to an end at Red Bull.\"",
+      "original_language": "en",
+      "category": "Team News",
+      "persian_summary": null,
+      "cluster_id": "d71db3258d339614"
+    },
     {
       "id": "86dda6919681b566f678",
       "original_title": "Lewis Hamilton makes Ferrari SF-27 request, FIA president floats F1 driver salary allowance – roundup",
@@ -8709,40 +8743,6 @@
       "category": "FIA & Regulations",
       "persian_summary": null,
       "cluster_id": "9252818739e4b99b"
-    },
-    {
-      "id": "3be781bc0be50605d331",
-      "original_title": "Coulthard: “La soluzione ai problemi della Ferrari? Günther Steiner”",
-      "translated_title": "",
-      "original_url": "https://www.formulapassion.it/f1/f1-news/coulthard-la-soluzione-ai-problemi-della-ferrari-gunther-steiner",
-      "normalized_url": "https://formulapassion.it/f1/f1-news/coulthard-la-soluzione-ai-problemi-della-ferrari-gunther-steiner",
-      "source_id": "formulapassion",
-      "source_name": "FormulaPassion",
-      "publication_date": "2026-12-19T07:00:00+00:00",
-      "collection_date": "2026-12-19T11:01:53.221357+00:00",
-      "thumbnail_url": null,
-      "description": "L'ex pilota scozzese vorrebbe un team principal estraneo alle logiche politiche di Maranello, ma Steiner ha già declinato l'invito",
-      "original_language": "it",
-      "category": "Team News",
-      "persian_summary": null,
-      "cluster_id": "144ab90c3ea3e934"
-    },
-    {
-      "id": "ffa5594ea94127166b3b",
-      "original_title": "Clarkson si infila nella lite Hamilton-Musk: “Lewis come Greta Thunberg, ha studiato poco e parla come un algoritmo”",
-      "translated_title": "",
-      "original_url": "https://www.formulapassion.it/f1/f1-news/clarkson-si-infila-nella-lite-hamilton-musk-lewis-come-greta-thunberg-ha-studiato-poco-e-parla-come-un-algoritmo",
-      "normalized_url": "https://formulapassion.it/f1/f1-news/clarkson-si-infila-nella-lite-hamilton-musk-lewis-come-greta-thunberg-ha-studiato-poco-e-parla-come-un-algoritmo",
-      "source_id": "formulapassion",
-      "source_name": "FormulaPassion",
-      "publication_date": "2026-12-19T07:00:00+00:00",
-      "collection_date": "2026-12-19T11:01:53.221357+00:00",
-      "thumbnail_url": null,
-      "description": "Anche il celebre presentatore inglese sottolinea l'ipocrisia del pilota Ferrari, \"colpevole\" di parlare di povertà mentre ostenta orologi e orecchini costosi",
-      "original_language": "it",
-      "category": "Driver News",
-      "persian_summary": null,
-      "cluster_id": "e1707e7ad3fda6d5"
     }
   ]
 }
