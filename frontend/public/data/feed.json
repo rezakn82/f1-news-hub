@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2026-12-31T21:06:02.638993+00:00",
+  "last_global_update": "2027-01-01T01:53:23.753150+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 3
     },
@@ -27,10 +27,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
-      "articles_count": 89
+      "articles_count": 88
     },
     {
       "source_id": "skysport_f1_it",
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 36
     },
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 34
     },
@@ -72,8 +72,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 109
     },
@@ -87,8 +87,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 105
     },
@@ -102,8 +102,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 17
     },
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 8
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 29
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 22
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,10 +192,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
-      "articles_count": 18
+      "articles_count": 19
     },
     {
       "source_id": "racefans",
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 15
     },
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 15
     },
@@ -237,13 +237,30 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2026-12-31T21:06:02.638993+00:00",
-      "last_success": "2026-12-31T21:06:02.638993+00:00",
+      "last_checked": "2027-01-01T01:53:23.753150+00:00",
+      "last_success": "2027-01-01T01:53:23.753150+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "224889c5a2d2e5268a99",
+      "original_title": "Formula 1 2027 Race Schedule",
+      "translated_title": "",
+      "original_url": "https://www.the-race.com/race-events/event-formula-1/",
+      "normalized_url": "https://the-race.com/race-events/event-formula-1",
+      "source_id": "therace",
+      "source_name": "The Race",
+      "publication_date": "2027-01-01T01:00:03+00:00",
+      "collection_date": "2027-01-01T01:53:20.917918+00:00",
+      "thumbnail_url": null,
+      "description": "",
+      "original_language": "en",
+      "category": "Transfers & Rumors",
+      "persian_summary": null,
+      "cluster_id": "66b565eac9fab697"
+    },
     {
       "id": "749c89ea7351737af75f",
       "original_title": "Why Oscar Piastri misses the podium of Australia’s greatest F1 drivers",
@@ -8726,23 +8743,6 @@
       "category": "Team News",
       "persian_summary": null,
       "cluster_id": "36d0e6723c04a304"
-    },
-    {
-      "id": "1a6d927b8c9fed2a5541",
-      "original_title": "Lambiase svela la qualità migliore di Verstappen: “Ricerca sempre la perfezione, come me. Ma può avere risvolti negativi”",
-      "translated_title": "",
-      "original_url": "https://www.formulapassion.it/f1/f1-news/lambiase-svela-la-qualita-migliore-di-verstappen-ricerca-sempre-la-perfezione-come-me-ma-puo-avere-risvolti-negativi",
-      "normalized_url": "https://formulapassion.it/f1/f1-news/lambiase-svela-la-qualita-migliore-di-verstappen-ricerca-sempre-la-perfezione-come-me-ma-puo-avere-risvolti-negativi",
-      "source_id": "formulapassion",
-      "source_name": "FormulaPassion",
-      "publication_date": "2026-12-20T07:00:00+00:00",
-      "collection_date": "2026-12-20T07:07:17.174014+00:00",
-      "thumbnail_url": null,
-      "description": "L'ingegnere ormai ex Red Bull ha raccontato l'aspetto che più gli mancherà del suo rapporto professionale con Verstappen",
-      "original_language": "it",
-      "category": "Driver News",
-      "persian_summary": null,
-      "cluster_id": "d26b38d555e5180d"
     }
   ]
 }
