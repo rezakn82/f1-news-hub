@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2027-01-01T17:45:46.580596+00:00",
+  "last_global_update": "2027-01-01T22:55:56.880100+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 3
     },
@@ -27,10 +27,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
-      "articles_count": 88
+      "articles_count": 87
     },
     {
       "source_id": "skysport_f1_it",
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 41
     },
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 35
     },
@@ -72,10 +72,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
-      "articles_count": 104
+      "articles_count": 105
     },
     {
       "source_id": "planetf1",
@@ -87,8 +87,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 105
     },
@@ -102,8 +102,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 16
     },
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 8
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 29
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 23
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 19
     },
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 14
     },
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 15
     },
@@ -237,13 +237,64 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T17:45:46.580596+00:00",
-      "last_success": "2027-01-01T17:45:46.580596+00:00",
+      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_success": "2027-01-01T22:55:56.880100+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "5a640b25b60e1b160320",
+      "original_title": "How winning the F1 title early affected Kimi Antonelli's focus",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2027-01-01T20:37:31+00:00",
+      "collection_date": "2027-01-01T22:55:55.005985+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/0o5A4GoY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "description": "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the campaign. The Mercedes driver won five consecutive races in the opening six rounds of 2026 and it soon became a question of when, rather than if, he would clinch his maiden title. That question was answered at the Mexican Grand ... Keep reading",
+      "original_language": "en",
+      "category": "Driver News",
+      "persian_summary": null,
+      "cluster_id": "1ec7be35fd038f22"
+    },
+    {
+      "id": "a35820ea164794eada94",
+      "original_title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2027-01-01T18:37:09+00:00",
+      "collection_date": "2027-01-01T22:55:55.005985+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/YK15W1B0/s6/gabriel-bortoleto-audi-f1-team.jpg",
+      "description": "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself struggling at the back of the grid alongside Aston Martin and Cadillac. The German marque made its F1 debut last year after taking over the Sauber squad and signalled its intent by becoming the first team to run its 2026 car in January ... Keep reading",
+      "original_language": "en",
+      "category": "Race Weekend",
+      "persian_summary": null,
+      "cluster_id": "ebf3fc28cf64f3fc"
+    },
+    {
+      "id": "4fd37bce638c5be05fab",
+      "original_title": "The US Presidential link that transformed Liam Lawson in 2026",
+      "translated_title": "",
+      "original_url": "https://www.planetf1.com/news/liam-lawson-f1-2026-caa-obama-biden",
+      "normalized_url": "https://planetf1.com/news/liam-lawson-f1-2026-caa-obama-biden",
+      "source_id": "planetf1",
+      "source_name": "PlanetF1",
+      "publication_date": "2027-01-01T17:58:29+00:00",
+      "collection_date": "2027-01-01T22:55:55.272548+00:00",
+      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2027/01/01134556/liam-lawson-racing-bulls-120x120.jpg",
+      "description": "Liam Lawson has a breakout season in F1 2026.",
+      "original_language": "en",
+      "category": "Driver News",
+      "persian_summary": null,
+      "cluster_id": "c970ae60064c5ff6"
+    },
     {
       "id": "c1f11c53649e34940261",
       "original_title": "Lawrence Barretto’s 5 bold predictions for the 2027 season",
@@ -8692,57 +8743,6 @@
       "category": "Driver News",
       "persian_summary": null,
       "cluster_id": "ba4e7c7e8e56cff1"
-    },
-    {
-      "id": "908b31e007f79d49e018",
-      "original_title": "Liam Lawson save in spotlight as Racing Bulls boss wins Sky F1 award",
-      "translated_title": "",
-      "original_url": "https://www.planetf1.com/news/liam-lawson-support-alan-permane-sky-f1-award",
-      "normalized_url": "https://planetf1.com/news/liam-lawson-support-alan-permane-sky-f1-award",
-      "source_id": "planetf1",
-      "source_name": "PlanetF1",
-      "publication_date": "2026-12-20T17:35:53+00:00",
-      "collection_date": "2026-12-20T17:52:13.442791+00:00",
-      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/15144835/liam-lawson-racing-bulls-brazil-2026-planetf1-1-120x120.jpg",
-      "description": "Alan Permane was credited for playing a crucial role in keeping Liam Lawson on the grid.",
-      "original_language": "en",
-      "category": "Race Weekend",
-      "persian_summary": null,
-      "cluster_id": "17a2f9727d1534bf"
-    },
-    {
-      "id": "4b22d5c1e694b5872ec1",
-      "original_title": "Villeneuve e il 2026 di Piastri: “Un po’ troppo tardi e un po’ troppo poco”",
-      "translated_title": "",
-      "original_url": "https://www.formulapassion.it/f1/f1-news/villeneuve-2026-piastri-troppo-tardi-troppo-poco",
-      "normalized_url": "https://formulapassion.it/f1/f1-news/villeneuve-2026-piastri-troppo-tardi-troppo-poco",
-      "source_id": "formulapassion",
-      "source_name": "FormulaPassion",
-      "publication_date": "2026-12-20T16:00:42+00:00",
-      "collection_date": "2026-12-20T17:52:13.282320+00:00",
-      "thumbnail_url": null,
-      "description": "Il campione del mondo 1997 ha riassunto la stagione del pilota della McLaren, tornato sul podio nelle ultime tre gare dopo una serie di risultati negativi",
-      "original_language": "it",
-      "category": "Race Weekend",
-      "persian_summary": null,
-      "cluster_id": "9ca8e5f594ad5c45"
-    },
-    {
-      "id": "b600735ba177a4850607",
-      "original_title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
-      "translated_title": "",
-      "original_url": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "normalized_url": "https://motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589",
-      "source_id": "motorsport_en",
-      "source_name": "Motorsport.com",
-      "publication_date": "2026-12-20T16:00:04+00:00",
-      "collection_date": "2026-12-20T17:52:13.143198+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883589-b707-2.jpg",
-      "description": "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans. Reflecting on a decade together during their farewell episode of Red Bull Racing’s Talking Bull podcast, outgoing race engineer Gianpiero Lambiase pointed out how close Max Verstappen came to rewriting the record books even further in 2023. \"What people perhaps don't quite realise is that had ... Keep reading",
-      "original_language": "en",
-      "category": "Driver News",
-      "persian_summary": null,
-      "cluster_id": "72b1c53128e51fe4"
     }
   ]
 }
