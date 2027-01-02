@@ -1,5 +1,5 @@
 {
-  "last_global_update": "2027-01-01T22:55:56.880100+00:00",
+  "last_global_update": "2027-01-02T03:20:06.163183+00:00",
   "total_articles": 500,
   "sources": [
     {
@@ -12,8 +12,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 3
     },
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 87
     },
@@ -42,8 +42,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "XML News Sitemap",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 41
     },
@@ -57,8 +57,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 35
     },
@@ -72,10 +72,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
-      "articles_count": 105
+      "articles_count": 106
     },
     {
       "source_id": "planetf1",
@@ -87,10 +87,10 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
-      "articles_count": 105
+      "articles_count": 104
     },
     {
       "source_id": "autoracer",
@@ -102,8 +102,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 16
     },
@@ -117,7 +117,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 8
@@ -132,8 +132,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 29
     },
@@ -147,8 +147,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 23
     },
@@ -162,8 +162,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 0
     },
@@ -177,7 +177,7 @@
       "enabled": true,
       "status": "Error",
       "active_method": "Unavailable",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
       "last_success": null,
       "last_error": null,
       "articles_count": 0
@@ -192,8 +192,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 19
     },
@@ -207,8 +207,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 14
     },
@@ -222,8 +222,8 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 15
     },
@@ -237,13 +237,47 @@
       "enabled": true,
       "status": "Online",
       "active_method": "RSS/Atom Feed",
-      "last_checked": "2027-01-01T22:55:56.880100+00:00",
-      "last_success": "2027-01-01T22:55:56.880100+00:00",
+      "last_checked": "2027-01-02T03:20:06.163183+00:00",
+      "last_success": "2027-01-02T03:20:06.163183+00:00",
       "last_error": null,
       "articles_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "8f3aa59cbfbda31d4b3e",
+      "original_title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2027-01-02T03:00:03+00:00",
+      "collection_date": "2027-01-02T03:20:04.213315+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/YK15knk0/s6/charles-leclerc-ferrari-a10885230-b704-4.jpg",
+      "description": "Before Charles Leclerc ever pulled on Ferrari red, Jules Bianchi made sure Maranello knew his name. Appearing on the Il Fienile podcast with host Luca Zaia, former Ferrari Driver Academy director Massimo Rivola - who led the Scuderia’s junior programme from 2016 through 2018 after seven seasons as sporting director - explained how deeply Bianchi’s legacy shaped Ferrari’s modern era. \"I ... Keep reading",
+      "original_language": "en",
+      "category": "Driver News",
+      "persian_summary": null,
+      "cluster_id": "896b7c32e60d07be"
+    },
+    {
+      "id": "9cbd2a89b7fcff8e1817",
+      "original_title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+      "translated_title": "",
+      "original_url": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "normalized_url": "https://motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865",
+      "source_id": "motorsport_en",
+      "source_name": "Motorsport.com",
+      "publication_date": "2027-01-02T01:00:02+00:00",
+      "collection_date": "2027-01-02T03:20:04.213315+00:00",
+      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/6AlvmAwY/s6/charles-leclerc-ferrari-lewis-a10885865-b704-2.jpg",
+      "description": "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership. After a bruising second season alongside Lewis Hamilton, Charles Leclerc is drawing a clear line between fierce internal competition and the badge on both cars. In a Sky Sport F1 interview, Leclerc reflected on racing beside a driver whose dominance defined his own junior years ... Keep reading",
+      "original_language": "en",
+      "category": "Driver News",
+      "persian_summary": null,
+      "cluster_id": "4bb1823ea9a3803c"
+    },
     {
       "id": "5a640b25b60e1b160320",
       "original_title": "How winning the F1 title early affected Kimi Antonelli's focus",
@@ -8709,40 +8743,6 @@
       "category": "Latest News",
       "persian_summary": null,
       "cluster_id": "1c050991f8c5b7fc"
-    },
-    {
-      "id": "58b5a3c4f4fb86d02c72",
-      "original_title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
-      "translated_title": "",
-      "original_url": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "normalized_url": "https://motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111",
-      "source_id": "motorsport_en",
-      "source_name": "Motorsport.com",
-      "publication_date": "2026-12-20T23:55:12+00:00",
-      "collection_date": "2026-12-21T00:45:12.322322+00:00",
-      "thumbnail_url": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10884111-b704-2.jpg",
-      "description": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. Hamilton and Leclerc were far more evenly matched in their second season as team-mates. The seven-time champion won in Barcelona in June and Leclerc secured a win at the British Grand Prix a month later. The Maranello duo ended the season fifth ... Keep reading",
-      "original_language": "en",
-      "category": "Race Weekend",
-      "persian_summary": null,
-      "cluster_id": "6b5ffc55922fb1c2"
-    },
-    {
-      "id": "97f2f42fdced1033477e",
-      "original_title": "The ‘bogey track’ curse that followed Oscar Piastri in F1 2026",
-      "translated_title": "",
-      "original_url": "https://www.planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
-      "normalized_url": "https://planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
-      "source_id": "planetf1",
-      "source_name": "PlanetF1",
-      "publication_date": "2026-12-20T20:01:07+00:00",
-      "collection_date": "2026-12-20T21:28:43.417985+00:00",
-      "thumbnail_url": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/20101543/oscar-piastri-mclaren-bogey-tracks-120x120.jpg",
-      "description": "\"It's not surprising that it's been a more challenging season.\"",
-      "original_language": "en",
-      "category": "Driver News",
-      "persian_summary": null,
-      "cluster_id": "ba4e7c7e8e56cff1"
     }
   ]
 }
